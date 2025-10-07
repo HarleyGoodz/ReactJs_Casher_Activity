@@ -1,0 +1,107 @@
+/* Cashier Card Wrapper */
+.cashier-card {
+  background: #1a1a1a; /* Dark card background */
+  border-radius: 20px;
+  padding: 25px 20px;
+  margin: 20px;
+  width: 220px;
+  text-align: left;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for the card */
+.cashier-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(128, 0, 128, 0.6);
+}
+
+/* Cashier Title */
+.cashier-card h2 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #e0c3fc;
+  margin-bottom: 20px;
+  letter-spacing: 0.8px;
+  border-bottom: 2px solid #9b30ff;
+  padding-bottom: 8px;
+}
+
+/* Status Box */
+.serving, .idle {
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1rem;
+  border-left: 6px solid;
+  margin-bottom: 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Serving State */
+.serving {
+  background-color: #4b0082;
+  border-left-color: #9b30ff;
+  color: #e0c3fc;
+}
+
+/* Idle State */
+.idle {
+  background-color: #2c2c2c;
+  border-left-color: #555;
+  color: #ccc;
+}
+
+/* Queue list section inside cashier card */
+.queue-list {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Queue list header */
+.queue-list strong {
+  font-size: 0.95rem;
+  color: #e0c3fc;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Queue entries */
+.queue-list p {
+  background-color: #2c2c2c;
+  color: #fff;
+  border-left: 5px solid;
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Priority customer appearance */
+.queue-list .priority {
+  background-color: #4b0082;
+  border-left-color: #9b30ff;
+  color: #e0c3fc;
+}
+
+/* Normal customer appearance */
+.queue-list .normal {
+  background-color: #2e0854;
+  border-left-color: #a64ca6;
+  color: #d1b3ff;
+}
+
+/* Smooth hover lift */
+.serving:hover, .idle:hover, .queue-list p:hover {
+  transform: translateY(-3px) scale(1.01);
+  box-shadow: 0 6px 15px rgba(128, 0, 128, 0.6);
+}
